@@ -33,8 +33,6 @@
 
 ###
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=khalid9080" alt="khalid9080" /></a> </p>
-
 - 🔭 I’m currently working on [BlissBonds](https://bliss-bonds.web.app)
 
 - 🌱 I’m currently learning **Next JS, Mern Stack**
@@ -71,7 +69,6 @@
 
 
 
-  ![snake gif](https://github.com/Khalid9080/Khalid9080/blob/output/github-snake.svg)
 
   
 
